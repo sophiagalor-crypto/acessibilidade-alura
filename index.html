@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade Web na Prática</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Acessibilidade Web</h1>
+        <p>Construindo uma internet inclusiva para todas as pessoas</p>
+        
+        <!-- Controles de Leitura em Voz Alta (TTS) -->
+        <div class="tts-controles" role="region" aria-label="Controles de leitura de tela">
+            <button id="btn-ler" type="button">🔊 Ouvir Texto</button>
+            <button id="btn-pausar" type="button" disabled>⏸️ Pausar</button>
+            <button id="btn-parar" type="button" disabled>⏹️ Parar</button>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section>
+            <h2>O que é Acessibilidade Web?</h2>
+            <p>
+                Acessibilidade web significa garantir que sites, ferramentas e tecnologias sejam projetados e desenvolvidos para que pessoas com deficiência possam usá-los. Isso inclui pessoas com deficiências visuais, auditivas, motoras e cognitivas.
+            </p>
+        </section>
+
+        <section>
+            <h2>Qual a importância da Acessibilidade?</h2>
+            <article>
+                <h3>1. Inclusão Social e Direito</h3>
+                <p>
+                    A internet é essencial para educação, trabalho e serviços públicos. Garantir o acesso igualitário evita a exclusão digital e respeita leis como a Lei Brasileira de Inclusão (LBI).
+                </p>
+            </article>
+
+            <article>
+                <h3>2. Melhor Experiência para Todos</h3>
+                <p>
+                    Recursos de acessibilidade beneficiam todos os usuários: legendas ajudam quem está em ambientes barulhentos, bom contraste facilita a leitura sob luz solar e a navegação por teclado agiliza o uso.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto acadêmico sobre Acessibilidade Digital &bull; Desenvolvido com HTML, CSS e JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
